@@ -592,6 +592,7 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 | [0189-rotate-array](https://github.com/priyanshu172004/LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/priyanshu172004/LeetCode/tree/master/0202-happy-number) |
 | [0224-basic-calculator](https://github.com/priyanshu172004/LeetCode/tree/master/0224-basic-calculator) |
+| [0263-ugly-number](https://github.com/priyanshu172004/LeetCode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/priyanshu172004/LeetCode/tree/master/0268-missing-number) |
 | [0396-rotate-function](https://github.com/priyanshu172004/LeetCode/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/priyanshu172004/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
