@@ -191,6 +191,7 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 | [0229-majority-element-ii](https://github.com/priyanshu172004/LeetCode/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/priyanshu172004/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/priyanshu172004/LeetCode/tree/master/0268-missing-number) |
+| [0274-h-index](https://github.com/priyanshu172004/LeetCode/tree/master/0274-h-index) |
 | [0283-move-zeroes](https://github.com/priyanshu172004/LeetCode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/priyanshu172004/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/priyanshu172004/LeetCode/tree/master/0303-range-sum-query-immutable) |
@@ -474,6 +475,7 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 | [0229-majority-element-ii](https://github.com/priyanshu172004/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/priyanshu172004/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/priyanshu172004/LeetCode/tree/master/0268-missing-number) |
+| [0274-h-index](https://github.com/priyanshu172004/LeetCode/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/priyanshu172004/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/priyanshu172004/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0435-non-overlapping-intervals](https://github.com/priyanshu172004/LeetCode/tree/master/0435-non-overlapping-intervals) |
@@ -965,6 +967,7 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 ## Counting Sort
 |  |
 | ------- |
+| [0274-h-index](https://github.com/priyanshu172004/LeetCode/tree/master/0274-h-index) |
 | [0912-sort-an-array](https://github.com/priyanshu172004/LeetCode/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/priyanshu172004/LeetCode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/priyanshu172004/LeetCode/tree/master/1122-relative-sort-array) |
