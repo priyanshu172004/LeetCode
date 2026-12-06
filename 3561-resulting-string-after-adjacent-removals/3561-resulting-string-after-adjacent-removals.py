@@ -1,10 +1,7 @@
-from collections import deque
-
-
 class Solution:
 
   def resultingString(self, s: str) -> str:
-    stack = deque()
+    stack = []
 
     for char in s:
       if stack and abs(ord(stack[-1]) - ord(char)) in (1, 25):
