@@ -1,7 +1,7 @@
 class Solution:
 
   def resultingString(self, s: str) -> str:
-    stack = []
+    stack = deque()
 
     for char in s:
       if stack and abs(ord(stack[-1]) - ord(char)) in (1, 25):
