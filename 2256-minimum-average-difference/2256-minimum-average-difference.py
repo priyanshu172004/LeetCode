@@ -19,6 +19,9 @@ class Solution:
             avg = abs(frontAvg - backAvg)
             minAvg = min(minAvg, avg)
 
+            if minAvg == 0:
+                return i
+
             temp.append(minAvg)
 
         for i in range(len(temp)):
