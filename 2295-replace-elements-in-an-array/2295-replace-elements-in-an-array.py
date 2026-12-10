@@ -8,7 +8,6 @@ class Solution:
         for i in range(len(operations)):
             first = operations[i][0]
             second = operations[i][1]
-
             index = hashMap[first]
 
             nums[index] = second
