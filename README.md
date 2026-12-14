@@ -285,6 +285,7 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 | [2053-kth-distinct-string-in-an-array](https://github.com/priyanshu172004/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/priyanshu172004/LeetCode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/priyanshu172004/LeetCode/tree/master/2078-two-furthest-houses-with-different-colors) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/priyanshu172004/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/priyanshu172004/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/priyanshu172004/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/priyanshu172004/LeetCode/tree/master/2295-replace-elements-in-an-array) |
@@ -394,6 +395,7 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/priyanshu172004/LeetCode/tree/master/1700-minimum-time-to-make-rope-colorful) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/priyanshu172004/LeetCode/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/priyanshu172004/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/priyanshu172004/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3742-maximum-path-score-in-a-grid](https://github.com/priyanshu172004/LeetCode/tree/master/3742-maximum-path-score-in-a-grid) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/priyanshu172004/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Hash Table
@@ -593,6 +595,7 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 | [0994-rotting-oranges](https://github.com/priyanshu172004/LeetCode/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/priyanshu172004/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [2017-grid-game](https://github.com/priyanshu172004/LeetCode/tree/master/2017-grid-game) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/priyanshu172004/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2352-equal-row-and-column-pairs](https://github.com/priyanshu172004/LeetCode/tree/master/2352-equal-row-and-column-pairs) |
 | [2596-check-knight-tour-configuration](https://github.com/priyanshu172004/LeetCode/tree/master/2596-check-knight-tour-configuration) |
 | [2965-find-missing-and-repeated-values](https://github.com/priyanshu172004/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
