@@ -7,8 +7,6 @@ class Solution:
 
         deleteCount = 0
         while len(hashMap) > k:
-            last = hashMap.popitem()
-            deleteCount += last[1]
+            deleteCount += hashMap.popitem()[1]
+            # deleteCount += last[1]
         return deleteCount
-            
-        
