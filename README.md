@@ -640,6 +640,7 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 | [0263-ugly-number](https://github.com/priyanshu172004/LeetCode/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/priyanshu172004/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/priyanshu172004/LeetCode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/priyanshu172004/LeetCode/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/priyanshu172004/LeetCode/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/priyanshu172004/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/priyanshu172004/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -1147,4 +1148,8 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/priyanshu172004/LeetCode/tree/master/0918-maximum-sum-circular-subarray) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/priyanshu172004/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
