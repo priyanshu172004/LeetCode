@@ -138,6 +138,7 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 | [3713-longest-balanced-substring-i](https://github.com/priyanshu172004/LeetCode/tree/master/3713-longest-balanced-substring-i) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/priyanshu172004/LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/priyanshu172004/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/priyanshu172004/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/priyanshu172004/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
 |  |
@@ -597,6 +598,7 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 | [3561-resulting-string-after-adjacent-removals](https://github.com/priyanshu172004/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/priyanshu172004/LeetCode/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3842-toggle-light-bulbs](https://github.com/priyanshu172004/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/priyanshu172004/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -673,6 +675,7 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 | [3783-mirror-distance-of-an-integer](https://github.com/priyanshu172004/LeetCode/tree/master/3783-mirror-distance-of-an-integer) |
 | [3871-count-commas-in-range-ii](https://github.com/priyanshu172004/LeetCode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/priyanshu172004/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/priyanshu172004/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
