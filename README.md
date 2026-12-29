@@ -1140,6 +1140,7 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 ## Pigeonhole Principle
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/priyanshu172004/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0523-continuous-subarray-sum](https://github.com/priyanshu172004/LeetCode/tree/master/0523-continuous-subarray-sum) |
 ## Rolling Hash
 |  |
@@ -1153,6 +1154,7 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/priyanshu172004/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0287-find-the-duplicate-number](https://github.com/priyanshu172004/LeetCode/tree/master/0287-find-the-duplicate-number) |
 ## Monotonic Queue
 |  |
 | ------- |
