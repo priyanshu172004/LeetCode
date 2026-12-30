@@ -1,5 +1,5 @@
 class Solution:
-    def kthDistinct(self, arr: List[str], k: int) -> str:
+    def kthDistinct(self, arr: list[str], k: int) -> str:
         s = Counter(arr)
         for i in s:
             if s[i] == 1:
