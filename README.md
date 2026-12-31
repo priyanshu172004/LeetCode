@@ -1018,6 +1018,7 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/priyanshu172004/LeetCode/tree/master/0547-number-of-provinces) |
+| [1791-find-center-of-star-graph](https://github.com/priyanshu172004/LeetCode/tree/master/1791-find-center-of-star-graph) |
 ## Trie
 |  |
 | ------- |
