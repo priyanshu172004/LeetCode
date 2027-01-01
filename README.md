@@ -569,6 +569,7 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 | [0209-minimum-size-subarray-sum](https://github.com/priyanshu172004/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/priyanshu172004/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/priyanshu172004/LeetCode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/priyanshu172004/LeetCode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/priyanshu172004/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/priyanshu172004/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0374-guess-number-higher-or-lower](https://github.com/priyanshu172004/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
@@ -583,6 +584,7 @@ Solutions for LeetCode Problems (Easy, Medium, Hard)
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/priyanshu172004/LeetCode/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/priyanshu172004/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
 ## Simulation
 |  |
